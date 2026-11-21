@@ -1,4 +1,4 @@
-// Robin: main process. Serves the window's files from app://robin/ (ES modules
+// Thankfinch: main process. Serves the window's files from app://thankfinch/ (ES modules
 // under a strict Content Security Policy) and registers the two IPC channels
 // in ipc.js. Nothing in the window touches the disk directly.
 import { app, BrowserWindow, net, protocol } from "electron";
@@ -11,7 +11,7 @@ const SRC = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ROOT = path.join(SRC, "..");
 const SERVED = servedFolders(SRC, ROOT);
 
-if (process.env.ROBIN_USER_DATA) app.setPath("userData", process.env.ROBIN_USER_DATA);
+if (process.env.THANKFINCH_USER_DATA) app.setPath("userData", process.env.THANKFINCH_USER_DATA);
 
 protocol.registerSchemesAsPrivileged([{ scheme: "app", privileges: { standard: true, secure: true, supportFetchAPI: true } }]);
 
@@ -29,7 +29,7 @@ function createWindow() {
     height: 860,
     minWidth: 820,
     minHeight: 560,
-    title: "Robin",
+    title: "Thankfinch",
     icon: path.join(ROOT, "build", "icon.png"),
     autoHideMenuBar: true,
     webPreferences: {
@@ -43,8 +43,8 @@ function createWindow() {
   // The window never opens popups or navigates away (a stray drop would otherwise open the file).
   win.webContents.setWindowOpenHandler(() => ({ action: "deny" }));
   win.webContents.on("will-navigate", (e) => e.preventDefault());
-  win.loadURL("app://robin/renderer/index.html");
-  if (process.env.ROBIN_SMOKE) smokeTest(win, process.env.ROBIN_SMOKE, process.env.ROBIN_SMOKE_ART);
+  win.loadURL("app://thankfinch/renderer/index.html");
+  if (process.env.THANKFINCH_SMOKE) smokeTest(win, process.env.THANKFINCH_SMOKE, process.env.THANKFINCH_SMOKE_ART);
 }
 
 /** Designs the smoke test walks through: presets, every shape, both layouts, a big insert. */
@@ -114,9 +114,9 @@ function smokeTest(win, outFile, art) {
   });
 }
 
-app.setAppUserModelId("app.flockton.robin");
+app.setAppUserModelId("app.flockton.thankfinch");
 
-if (!process.env.ROBIN_SMOKE && !app.requestSingleInstanceLock()) app.exit(0);
+if (!process.env.THANKFINCH_SMOKE && !app.requestSingleInstanceLock()) app.exit(0);
 app.on("second-instance", () => {
   const win = BrowserWindow.getAllWindows()[0];
   if (win) {

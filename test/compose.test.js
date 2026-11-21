@@ -30,7 +30,7 @@ describe("composePdf", () => {
     expect(doc.getPageCount()).toBe(3);
     const { width, height } = doc.getPage(0).getSize();
     expect([width, height]).toEqual([612, 792]);
-    expect(doc.getCreator()).toBe("Robin");
+    expect(doc.getCreator()).toBe("Thankfinch");
   });
 
   it("works for circles and square corners without marks", async () => {

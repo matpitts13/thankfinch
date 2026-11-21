@@ -1,4 +1,4 @@
-﻿/* Robin — same calm system as Pigeonslip (Flockton). Tokens first; the paper
+﻿/* Thankfinch — same calm system as Pigeonslip (Flockton). Tokens first; the paper
    preview is always light, because it shows what comes out of the printer. */
 
 /* Fonts drawn on the stickers (SIL Open Font License, see fonts/OFL-*.txt). */
@@ -746,7 +746,7 @@ input.num {
   background: var(--surface-2);
 }
 
-/* Robin's bar has no controls in the middle: actions sit on the right. */
+/* Thankfinch's bar has no controls in the middle: actions sit on the right. */
 .bar-actions {
   margin-left: auto;
 }

@@ -9,9 +9,9 @@ import { checkFeedbackPayload, feedbackMailto } from "./feedback.js";
 import { FILE_KINDS, PRINT_SIZES, checkPrintPayload, checkSavePayload } from "./validate.js";
 
 export const CHANNELS = {
-  saveFile: "robin:save-file",
-  print: "robin:print",
-  feedback: "robin:feedback",
+  saveFile: "thankfinch:save-file",
+  print: "thankfinch:print",
+  feedback: "thankfinch:feedback",
 };
 
 /**
@@ -23,8 +23,8 @@ function handle(channel, fn) {
   ipcMain.removeHandler(channel);
   ipcMain.handle(channel, async (e, p) => {
     try {
-      // Only Robin's own page may ask.
-      if (!e.senderFrame?.url.startsWith("app://robin/")) throw new Error("Not allowed.");
+      // Only Thankfinch's own page may ask.
+      if (!e.senderFrame?.url.startsWith("app://thankfinch/")) throw new Error("Not allowed.");
       return { ok: true, value: await fn(e, p) };
     } catch (err) {
       return { ok: false, error: err instanceof Error ? err.message : String(err) };
@@ -50,7 +50,7 @@ export function registerIpc() {
 
   handle(CHANNELS.feedback, async (_e, p) => {
     const { kind } = checkFeedbackPayload(p);
-    const info = { appName: "Robin", version: app.getVersion(), os: `Windows ${os.release()} (${process.arch}), Electron ${process.versions.electron}` };
+    const info = { appName: "Thankfinch", version: app.getVersion(), os: `Windows ${os.release()} (${process.arch}), Electron ${process.versions.electron}` };
     await shell.openExternal(feedbackMailto(kind, info));
     return { opened: true };
   });

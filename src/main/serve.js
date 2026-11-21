@@ -1,4 +1,4 @@
-// Which files the window may load over app://robin/. No Electron imports,
+// Which files the window may load over app://thankfinch/. No Electron imports,
 // so the tests can check it directly.
 import path from "node:path";
 
@@ -30,7 +30,7 @@ export function resolveAppUrl(href, served) {
   } catch {
     return null;
   }
-  if (url.protocol !== "app:" || url.host !== "robin") return null;
+  if (url.protocol !== "app:" || url.host !== "thankfinch") return null;
   let pathname;
   try {
     pathname = decodeURIComponent(url.pathname);

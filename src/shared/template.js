@@ -1,6 +1,6 @@
 // Blank design templates (SVG) for making your own sticker art in Canva,
 // Inkscape, Affinity, Illustrator and so on. The artboard is the full
-// bleed area, so art exported at the artboard size drops straight into Robin.
+// bleed area, so art exported at the artboard size drops straight into Thankfinch.
 
 import { cornerRadius } from "./catalog.js";
 
@@ -46,7 +46,7 @@ export function templateSvg(size, shape, bleed) {
   const fontSize = f(Math.max(5, Math.min(10, W / 16)));
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${inch(size.w + 2 * bleed)}in" height="${inch(size.h + 2 * bleed)}in" viewBox="0 0 ${f(W)} ${f(H)}">
-  <title>Robin template: ${escapeXml(size.name)}</title>
+  <title>Thankfinch template: ${escapeXml(size.name)}</title>
   <desc>Red: bleed edge (extend your background to here). Black: cut line. Blue dashed: safe zone (keep text and faces inside). Hide this layer before exporting.</desc>
   <g id="guides" fill="none">
     <rect x="0.5" y="0.5" width="${f(W - 1)}" height="${f(H - 1)}" stroke="#e5484d" stroke-width="1"/>

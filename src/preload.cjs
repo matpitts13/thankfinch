@@ -9,7 +9,7 @@ async function call(channel, payload) {
 }
 
 contextBridge.exposeInMainWorld("api", {
-  saveFile: (kind, name, bytes) => call("robin:save-file", { kind, name, bytes }),
-  print: (paper) => call("robin:print", { paper }),
-  feedback: (kind) => call("robin:feedback", { kind }),
+  saveFile: (kind, name, bytes) => call("thankfinch:save-file", { kind, name, bytes }),
+  print: (paper) => call("thankfinch:print", { paper }),
+  feedback: (kind) => call("thankfinch:feedback", { kind }),
 });

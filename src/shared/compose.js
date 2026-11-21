@@ -32,8 +32,8 @@ export async function composePdf(PDFLib, job) {
   const sheets = Math.max(1, Math.min(100, Math.floor(job.sheets) || 1));
   const out = await PDFDocument.create();
   out.setTitle("Stickers");
-  out.setCreator("Robin");
-  out.setProducer("Robin");
+  out.setCreator("Thankfinch");
+  out.setProducer("Thankfinch");
   const image = await out.embedPng(job.png);
   const marks = job.marks ? cropMarks(job.slots, paper) : [];
   const fromTop = (yIn) => (paper.h - yIn) * PT;

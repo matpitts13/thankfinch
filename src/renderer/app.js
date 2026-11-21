@@ -1,4 +1,4 @@
-// Robin window: design a sticker or insert card, see it laid out on a sheet,
+// Thankfinch window: design a sticker or insert card, see it laid out on a sheet,
 // then print, save a PDF, export a picture for a Cricut, or save a blank template.
 import * as PDFLib from "../vendor/pdf-lib/pdf-lib.esm.min.js";
 import { BLEED, PAPERS, PLAIN_MARGIN, SIZES, cornerRadius, cutShape, sizeById, sizeSlug } from "../shared/catalog.js";
@@ -79,7 +79,7 @@ const state = {
 
 function loadPrefs() {
   try {
-    return JSON.parse(localStorage.getItem("robin.prefs") ?? "{}") ?? {};
+    return JSON.parse(localStorage.getItem("thankfinch.prefs") ?? "{}") ?? {};
   } catch {
     return {};
   }
@@ -88,7 +88,7 @@ function loadPrefs() {
 function savePrefs() {
   const { design, sizeId, corners, mode, paper, sheets, marks, outline, grids, nudge, artLayout } = state;
   try {
-    localStorage.setItem("robin.prefs", JSON.stringify({ design, sizeId, corners, mode, paper, sheets, marks, outline, grids, nudge, artLayout }));
+    localStorage.setItem("thankfinch.prefs", JSON.stringify({ design, sizeId, corners, mode, paper, sheets, marks, outline, grids, nudge, artLayout }));
   } catch {
     // storage unavailable: settings just won't be remembered
   }
@@ -385,7 +385,7 @@ function savePdf() {
     try {
       setStatus("Building the PDF…");
       const bytes = await buildPdf();
-      const r = await window.api.saveFile("pdf", `robin-${sizeSlug(size())}-${today()}`, bytes);
+      const r = await window.api.saveFile("pdf", `thankfinch-${sizeSlug(size())}-${today()}`, bytes);
       setStatus(r.saved ? `Saved to ${r.path}` : "");
     } catch (err) {
       setStatus(`Couldn't save the PDF: ${err instanceof Error ? err.message : err}`, true);
@@ -405,7 +405,7 @@ function exportCricut() {
   return enqueue(async () => {
     try {
       const s = size();
-      const r = await window.api.saveFile("png", `robin-${sizeSlug(s)}-cricut`, await cricutPng());
+      const r = await window.api.saveFile("png", `thankfinch-${sizeSlug(s)}-cricut`, await cricutPng());
       setStatus(r.saved ? `Saved to ${r.path}. In Cricut Design Space, upload it as a Print Then Cut image, set the width to ${s.w} in, then set how many you want.` : "");
     } catch (err) {
       setStatus(`Couldn't export: ${err instanceof Error ? err.message : err}`, true);
@@ -422,7 +422,7 @@ function saveTemplate() {
   return enqueue(async () => {
     try {
       const px = artPixels(size(), BLEED);
-      const r = await window.api.saveFile("svg", `robin-template-${sizeSlug(size())}`, templateBytes());
+      const r = await window.api.saveFile("svg", `thankfinch-template-${sizeSlug(size())}`, templateBytes());
       setStatus(
         r.saved
           ? `Saved to ${r.path}. Design on the artboard, hide the guides, export a ${px.w} × ${px.h} px PNG, then add it under Your art and choose "Fill the whole sticker".`

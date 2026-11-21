@@ -2,8 +2,8 @@
 // Static files only, on Cloudflare Workers' free plan.
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "flockton-robin",
+  "name": "thankfinch",
   "compatibility_date": "2026-11-19",
   "assets": { "directory": "site" },
-  "routes": [{ "pattern": "robin.ravenburst.com", "custom_domain": true }]
+  "routes": [{ "pattern": "thankfinch.ravenburst.com", "custom_domain": true }]
 }

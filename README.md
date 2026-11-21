@@ -1,12 +1,12 @@
 <img src="build/brand/pigeonslip-icon.svg" alt="Flockton pigeon logo" width="96" height="96">
 
-# Robin
+# Thankfinch
 
-**Website:** https://robin.ravenburst.com · **Download:** [Robin-Portable.exe](https://github.com/matpitts13/flockton-robin/releases/latest/download/Robin-Portable.exe) (or the [installer](https://github.com/matpitts13/flockton-robin/releases/latest/download/Robin-Setup.exe))
+**Website:** https://thankfinch.ravenburst.com · **Download:** [Thankfinch-Portable.exe](https://github.com/matpitts13/thankfinch/releases/latest/download/Thankfinch-Portable.exe) (or the [installer](https://github.com/matpitts13/thankfinch/releases/latest/download/Thankfinch-Setup.exe))
 
-A free Windows app for thank-you stickers and package insert cards. Part of [Flockton](https://flock-ton.ravenburst.com), free tools for small online sellers.
+A free Windows app for thank-you stickers and package insert cards. Part of [Flockton](https://flock-ton.ravenburst.com), free tools for small online sellers. (Called Robin in version 0.1; renamed because another software company already uses that name.)
 
-Pick a shape and size, start from a ready-made design or bring your own art, and Robin fills the sheet. Print on full-sheet sticker paper, pre-cut sticker sheets or cardstock, save a print-ready PDF, or export a picture for a Cricut.
+Pick a shape and size, start from a ready-made design or bring your own art, and Thankfinch fills the sheet. Print on full-sheet sticker paper, pre-cut sticker sheets or cardstock, save a print-ready PDF, or export a picture for a Cricut.
 
 ## Use it
 
@@ -14,7 +14,7 @@ Pick a shape and size, start from a ready-made design or bring your own art, and
 2. **Design:** start from one of ten thank-you designs, then change the words, shop name, font, colours, border and decoration.
 3. **Your art (optional):** add a logo (it sits above the words) or a finished design (it fills the whole sticker). PNG, JPG, WebP or SVG. You can drop it onto the window.
 4. **Print on:**
-   - *Plain paper, cardstock or full-sheet sticker paper:* Robin fits as many as it can, turning them sideways if that fits more, with crop marks in the margin for a paper trimmer.
+   - *Plain paper, cardstock or full-sheet sticker paper:* Thankfinch fits as many as it can, turning them sideways if that fits more, with crop marks in the margin for a paper trimmer.
    - *Pre-cut sticker sheet:* type in your sheet's columns, rows, margins and spacing (from the pack or the maker's template).
 5. Click **Print** (Ctrl+P) and keep the scale at **100% / Actual size**, or **Save PDF** (Ctrl+S).
 

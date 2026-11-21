@@ -1,4 +1,4 @@
-// Sticker and insert sizes, paper sizes and the shape rules Robin uses.
+// Sticker and insert sizes, paper sizes and the shape rules Thankfinch uses.
 // All measurements are inches. No DOM or Electron here, so tests load it directly.
 
 /**

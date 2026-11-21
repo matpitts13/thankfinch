@@ -1,0 +1,9 @@
+// Keeps old links to robin.ravenburst.com working. Deploy from this folder with:
+//   npx wrangler@4.160.0 deploy
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "flockton-robin",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-19",
+  "routes": [{ "pattern": "robin.ravenburst.com", "custom_domain": true }]
+}

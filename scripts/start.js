@@ -14,10 +14,10 @@ const env = { ...process.env };
 delete env.ELECTRON_RUN_AS_NODE;
 const smoke = process.argv.indexOf("--smoke");
 if (smoke >= 0) {
-  env.ROBIN_SMOKE = path.join(root, ".smoke", "smoke.png");
-  env.ROBIN_USER_DATA = path.join(root, ".smoke", "profile");
+  env.THANKFINCH_SMOKE = path.join(root, ".smoke", "smoke.png");
+  env.THANKFINCH_USER_DATA = path.join(root, ".smoke", "profile");
   const art = process.argv[smoke + 1];
-  if (art) env.ROBIN_SMOKE_ART = path.resolve(art);
+  if (art) env.THANKFINCH_SMOKE_ART = path.resolve(art);
   fs.mkdirSync(path.join(root, ".smoke"), { recursive: true });
 }
 const child = spawn(electron, ["."], { stdio: "inherit", env, cwd: root });

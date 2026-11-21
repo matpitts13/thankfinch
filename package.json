@@ -1,6 +1,6 @@
 {
-  "name": "flockton-robin",
-  "version": "0.1.1",
+  "name": "thankfinch",
+  "version": "0.2.0",
   "private": true,
   "description": "A free desktop app for thank-you stickers and package inserts: ready-made designs or your own art, in circles, squares and rectangles, for sticker sheets, cardstock or a Cricut.",
   "license": "MIT",
@@ -26,8 +26,8 @@
     "vitest": "5.1.1"
   },
   "build": {
-    "appId": "app.flockton.robin",
-    "productName": "Robin",
+    "appId": "app.flockton.thankfinch",
+    "productName": "Thankfinch",
     "directories": {
       "output": "dist"
     },
@@ -48,11 +48,11 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "shortcutName": "Robin",
-      "artifactName": "Robin-Setup.${ext}"
+      "shortcutName": "Thankfinch",
+      "artifactName": "Thankfinch-Setup.${ext}"
     },
     "portable": {
-      "artifactName": "Robin-Portable.${ext}"
+      "artifactName": "Thankfinch-Portable.${ext}"
     }
   }
 }

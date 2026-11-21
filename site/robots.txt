@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://robin.ravenburst.com/sitemap.xml
+Sitemap: https://thankfinch.ravenburst.com/sitemap.xml

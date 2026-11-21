@@ -5,7 +5,7 @@
 
 ## Context
 
-Robin shows a design in four places (the editor preview, the gallery thumbnails, the sheet preview and print, and the saved PDF) and exports a fifth form (a Cricut Print Then Cut PNG). If any of these drew the design differently, what the user saw would not be what printed. Designs mix text in bundled fonts, simple shapes, borders and user pictures (PNG, JPG, WebP, SVG).
+Thankfinch shows a design in four places (the editor preview, the gallery thumbnails, the sheet preview and print, and the saved PDF) and exports a fifth form (a Cricut Print Then Cut PNG). If any of these drew the design differently, what the user saw would not be what printed. Designs mix text in bundled fonts, simple shapes, borders and user pictures (PNG, JPG, WebP, SVG).
 
 ## Options considered
 
